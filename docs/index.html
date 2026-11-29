@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medical AI Daily — 2026-11-28</title>
+<title>Medical AI Daily — 2026-11-29</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -339,10 +339,10 @@ footer {
   <div class="hero-inner">
     <div class="icon">🧠</div>
     <h1><span class="title-line">Medical AI Daily</span></h1>
-    <div class="subtitle">2026-11-28 — 의료 AI 큐레이션</div>
+    <div class="subtitle">2026-11-29 — 의료 AI 큐레이션</div>
     <div class="stats">
-      <span>게시 12건</span>
-<span>딥러닝 방법론 5</span><span>EHR·임상 시계열 4</span><span>의료영상 AI 3</span>      <span>소스 3개</span>
+      <span>게시 2건</span>
+<span>EHR·임상 시계열 1</span><span>의료영상 AI 1</span>      <span>소스 3개</span>
       <span>매일 12:00 KST 업데이트</span>
       <span>중요도 정렬</span>
     </div>
@@ -357,8 +357,8 @@ footer {
     <form class="archive-controls" id="archive-form">
       <label class="visually-hidden" for="archive-date">날짜 선택</label>
       <input class="archive-date" id="archive-date" type="date"
-min="2026-08-31" max="2026-11-28"
-             value="2026-11-28" required>
+min="2026-08-31" max="2026-11-29"
+             value="2026-11-29" required>
       <button class="action-button" type="submit">기록 열기 ↗</button>
     </form>
     <div class="secondary-links">
@@ -375,7 +375,7 @@ min="2026-08-31" max="2026-11-28"
     e.preventDefault();
     var d = document.getElementById('archive-date').value;
     // 오늘치는 아카이브가 아니라 최신 페이지다.
-    if (d === "2026-11-28") { window.location.href = "index.html"; return; }
+    if (d === "2026-11-29") { window.location.href = "index.html"; return; }
     if (d) window.location.href = "archive/" + encodeURIComponent(d) + '.html';
   });
 })();
@@ -512,161 +512,40 @@ min="2026-08-31" max="2026-11-28"
 
 <div class="section">
   <div class="section-header">
-    <h2>⚙️ 딥러닝 방법론
-      <span class="count">5</span>
-    </h2>
-  </div>
-  <div class="subsection">📊 Uncertainty Quantification &amp; Calibration</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102847/" target="_blank" rel="noopener">Graph Stochastic Jump-Diffusion Equation for Uncertainty Estimation on Dynamic Graphs.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Xixun Lin 외 10인</span>    </div>
-    <p class="item-summary">Dynamic graph neural networks(DGNNs)의 불확실성 추정 문제를 다룬다. Graph Stochastic Jump-Diffusion Equation(GSJDE)을 사용한다. GNSJD는 aleatoric와 epistemic 불확실성을 모델링하며, 기존 기준을 초월하는 성능을 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">dynamic-graphs</span><span class="taxonomy-chip">uncertainty-estimation</span><span class="taxonomy-chip">graph-neural-networks</span><span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
-  </div>
-  <div class="subsection">🔍 Explainability &amp; Interpretability</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102848/" target="_blank" rel="noopener">DEEMO-R1: De-identity Multimodal Emotion Recognition and Reasoning with Reinforcement Learning.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Deng Li 외 6인</span>    </div>
-    <p class="item-summary">감정 인식과 설명을 위해 비식별화된 시각, 음성, 텍스트 입력을 다룬다. Supervised Fine-Tuning(SFT)의 한계를 극복하기 위해 Reinforcement Learning with Verifiable Rewards(RLVR)를 사용한다. DEEMO-R1은 새로운 보상 설계를 통해 감정 인식 정확도를 76.43%에서 87.50%로 향상시키고, 설명과 결과의 일관성을 크게 개선했다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">multimodal-emotion-recognition</span><span class="taxonomy-chip">reinforcement-learning</span><span class="taxonomy-chip">privacy-preserving</span><span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
-  </div>
-  <div class="subsection">🧩 Multimodal &amp; Self-Supervised Representation</div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102852/" target="_blank" rel="noopener">KTSE+: Simulated Inter-Image Erasing and Activation Leakage Suppression for Weakly Supervised Semantic Segmentation.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Yazhou Yao 외 6인</span>    </div>
-    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
-  </div>
-  <div class="subsection">🎨 Generative Modeling &amp; Editing</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102850/" target="_blank" rel="noopener">OmniCOCO-LC: Multi-scale Colorfulness Controllable Language-based Colorization.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Yifan Li 외 2인</span>    </div>
-    <p class="item-summary">텍스트 설명에 따른 그레이스케일 이미지의 정확한 컬러화를 다룬다. 코스-투-파인 프레임워크와 다단계 조건화 아키텍처를 사용한다. 정확성, 현실성, 그리고 종합적인 컨트롤러블성에서 최신 기법을 능가하는 결과를 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">language-based</span><span class="taxonomy-chip">colorization</span><span class="taxonomy-chip">multi-scale</span><span class="taxonomy-chip">colorfulness-control</span><span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
-  </div>
-  <div class="subsection">🛡 Robustness &amp; Domain Generalization</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102854/" target="_blank" rel="noopener">Confidence-Aware Mixup for Universal Semi-Supervised Medical Image Classification.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Lie Ju 외 7인</span>    </div>
-    <p class="item-summary">의료 이미지 분류에서 라벨 없는 이미지가 라벨 있는 세트에 없는 클래스나 이미징 도메인을 포함하는 문제를 다룬다. Confidence-Aware Mixup (CAM)을 사용한다. CAM은 분류기의 자신감에 기반해 예측 클래스 확률을 유지하고 나머지 확률을 다른 클래스에 고르게 분산시킨 후 MixUp을 통해 라벨 있는 이미지와 섞는다. CAM은 14개의 기존 SSL 방법과 비교해 12개 중 10개의 단일 라벨 설정에서 최고의 균형 정확도를 달성하고, 100개의 라벨 있는 환자에서 CheXpert 설정에서 최고의 평균 AUC와 mAP를 달성한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">confidence-aware-mixup</span><span class="taxonomy-chip">semi-supervised-learning</span><span class="taxonomy-chip">medical-image-classification</span><span class="taxonomy-chip taxonomy-venue">IEEE TMI</span>    </div>
-  </div>
-</div>
-<div class="section">
-  <div class="section-header">
     <h2>📈 EHR·임상 시계열
-      <span class="count">4</span>
+      <span class="count">1</span>
     </h2>
   </div>
   <div class="subsection">📝 Clinical LLM &amp; Note Understanding</div>
   <div class="item">
     <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43099069/" target="_blank" rel="noopener">Developing a scalable pipeline for data extraction from clinical letters through resource-efficient prompt engineering.</a>    </div>
+<a href="https://pubmed.ncbi.nlm.nih.gov/43103993/" target="_blank" rel="noopener">Clinical AI agents require oversight beyond answer accuracy.</a>    </div>
     <div class="item-meta">
       <span class="badge">PubMed</span>
-<span class="item-date">2026-08-13</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Ariel Yuhan Ong 외 11인</span>    </div>
-    <p class="item-summary">자유 형식의 임상 기록에서 정보를 추출하는 자원 효율적인 파이프라인을 개발한다. 대형 언어 모델(LLMs)을 활용해 반복적인 프롬프트 수정을 통해 성능을 향상시킨다. 전문 모델을 사용해 9개 조건에 대한 진단에서 최대 micro-averaged F1 점수 0.954를 달성하며, 다양한 LLMs에서도 우수한 성능을 보여준다.</p>
+<span class="item-date">2026-11-28</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
+<span class="item-authors">Vera Sorin 외 1인</span>    </div>
+    <p class="item-summary">임상 AI 에이전트는 정확한 답변뿐만 아니라 추가적인 감독 메커니즘이 필요하다. 이 논문은 AI의 의료 활용에서 오직 정확성만을 중점으로 두지 말고, 그 외의 감독 요소를 고려해야 함을 강조한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">clinical-letters</span><span class="taxonomy-chip">prompt-engineering</span><span class="taxonomy-chip">information-extraction</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43098328/" target="_blank" rel="noopener">Biomedical knowledge graph and large language model integration strategies for clinical applications: A scoping review.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-26</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Heloisa Oss Boll 외 6인</span>    </div>
-    <p class="item-summary">생물의학적 지식 그래프(BKGs)와 대형 언어 모델(LLMs)을 임상 응용에 통합하는 방법을 다룬다. GraphRAG와 BKG-informed finetuning 같은 기술을 사용한다. 131편의 논문을 분석해 LLMs가 주된 추론 구성요소로 활용되는 추세를 발견했으며, 임상 전문가의 검증이 부족해 실제 임상 적용이 제한적임을 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">biomedical-knowledge-graph</span><span class="taxonomy-chip">large-language-model</span><span class="taxonomy-chip">clinical-applications</span>    </div>
-  </div>
-  <div class="subsection">⚕️ Outcome &amp; Risk Prediction</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43097999/" target="_blank" rel="noopener">Post-TIPS prediction via multimodal interaction: A multi-center dataset and framework for survival, complication, and portal pressure assessment.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-24</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Junhao Dong 외 8인</span>    </div>
-    <p class="item-summary">Transjugular intrahepatic portosystemic shunt (TIPS)의 예후를 다룬다. MultiTIPS 데이터셋과 Dual-option segmentation, Multimodal interaction, Multi-task prediction을 통합한 프레임워크를 사용한다. 실험 결과, 제안된 방법이 기존 접근법보다 우수하며 임상 적용 가능성을 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">multimodal-interaction</span><span class="taxonomy-chip">treatment-prognosis</span><span class="taxonomy-chip">multi-center-dataset</span><span class="taxonomy-chip taxonomy-venue">MedIA</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43099123/" target="_blank" rel="noopener">Causal inference framework for personalised b/tsDMARD selection in rheumatoid arthritis: ANSWER cohort validation.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-08-13</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Kosuke Kita 외 11인</span>    </div>
-    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
+<span class="taxonomy-chip">clinical-ai</span><span class="taxonomy-chip">oversight-mechanism</span>    </div>
   </div>
 </div>
 <div class="section">
   <div class="section-header">
     <h2>🩺 의료영상 AI
-      <span class="count">3</span>
+      <span class="count">1</span>
     </h2>
   </div>
   <div class="subsection">🧲 Reconstruction, Generation &amp; Benchmark</div>
   <div class="item">
     <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43102851/" target="_blank" rel="noopener">Adaptive Factorization of Spectral Differences for Raman Hyperspectral Image Restoration.</a>    </div>
+<a href="https://pubmed.ncbi.nlm.nih.gov/43103360/" target="_blank" rel="noopener">Axonal signal fraction imaging from diffusion MRI.</a>    </div>
     <div class="item-meta">
       <span class="badge">PubMed</span>
-<span class="item-date">2026-11-27</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Yurong Chen 외 4인</span>    </div>
+<span class="item-date">2026-11-20</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Thina L Thøgersen 외 3인</span>    </div>
     <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43097998/" target="_blank" rel="noopener">Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-11-24</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Peng Li 외 2인</span>    </div>
-    <p class="item-summary">Magnetic resonance fingerprinting (MRF)의 정확도를 향상시키는 방법을 다룬다. 구조적 제약과 매개변수 맵의 공간 제약을 동시에 적용하는 이중 도메인 정규화 딥 언로ール 프레임워크를 사용한다. 실험 결과, 제안된 방법이 여러 최신 기법보다 우수한 성능을 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">magnetic-resonance-fingerprinting</span><span class="taxonomy-chip">dual-domain-regularization</span><span class="taxonomy-chip">deep-unrolled-framework</span><span class="taxonomy-chip taxonomy-venue">MedIA</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43099079/" target="_blank" rel="noopener">UniMedDiff: a knowledge-enhanced diffusion model for medical image generation from clinical reports.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-08-13</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Lexuan Liu 외 7인</span>    </div>
-    <p class="item-summary">고품질 의료 데이터의 부족이 컴퓨터 지원 진단의 발전을 제한하는 문제를 다룬다. UniMedDiff는 병리학적 지식을 통합한 확산 모델로, 긴 임상 보고서에서 추출한 텍스트 임베딩을 시각적 특징과 정합시켜 병리학적으로 다양한 의료 이미지를 생성한다. 다양한 폐 질환을 표현하는 가슴 X선 이미지 생성 등에서 우수한 성능을 보여주며, 1% 실제 데이터로 전체 데이터 수준의 성능을 달성한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">knowledge-enhanced-diffusion</span><span class="taxonomy-chip">medical-image-generation</span><span class="taxonomy-chip">clinical-reports</span>    </div>
+<span class="taxonomy-chip taxonomy-venue">MedIA</span>    </div>
   </div>
 </div>
 
@@ -682,7 +561,7 @@ min="2026-08-31" max="2026-11-28"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-11-23</span>      <span class="item-metric">▲ 228</span>
+<span class="item-date">2026-11-23</span>      <span class="item-metric">▲ 229</span>
 <span class="item-authors">Yue Huang 외</span>    </div>
 <p class="item-summary">장기 시간대의 실시간 제어 가능한 동작 생성을 위한 문제를 다룬다. Mamba 기반의 root-body 확산 구조에 로컬 어텐션, 재개 가능한 순환 상태, 지속적인 콘텐츠 메모리(PCM)를 통합한다. PCM은 압축된 동작 이력과 상태 변화, 텍스트 조건 특징을 동적으로 업데이트된 콘텐츠 슬롯으로 변환한다. 이 구조는 HiPHI에서 최대 39.52초의 정확한 종료 제어를 보여주며, RTX 4090에서 최적화 실행은 중앙 쌍 배속 6.138배를 달성한다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">humanoid-control</span><span class="taxonomy-chip">autoregressive-diffusion</span><span class="taxonomy-chip">persistent-content-memory</span>    </div>
@@ -694,7 +573,7 @@ min="2026-08-31" max="2026-11-28"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-11-13</span>      <span class="item-metric">▲ 170</span>
+<span class="item-date">2026-11-13</span>      <span class="item-metric">▲ 171</span>
 <span class="item-authors">Run Luo 외</span>    </div>
 <p class="item-summary">복잡한 상호작용 환경에서 장기 과제를 다룬다. perception, memory management, multi-step reasoning을 통합한 end-to-end 아키텍처를 사용한다. Gamer는 다양한 3D 오픈 월드 게임에서 우수한 일반화 능력을 보여주며, 기존 2D 게임 벤치마크에서도 경쟁력 있는 성과를 달성한다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">vision-language-action</span><span class="taxonomy-chip">long-horizon-tasks</span><span class="taxonomy-chip">reinforcement-learning</span>    </div>
@@ -730,7 +609,7 @@ min="2026-08-31" max="2026-11-28"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-11-25</span>      <span class="item-metric">▲ 128</span>
+<span class="item-date">2026-11-25</span>      <span class="item-metric">▲ 135</span>
 <span class="item-authors">Xichong Zhang 외</span>    </div>
 <p class="item-summary">Linear attention의 효율성을 활용한 long-sequence modeling에서 Gated DeltaNet-2(GDN-2)의 training 실패 문제를 다룬다. 비대칭 erasure를 대칭 erasure로 변경하고 decay-regulated residual writing을 도입하여 문제를 해결한다. 이 방법은 1.6B 파라미터 모델에서 128K 평균 RULER 점수를 6.80 포인트 상승시키고, 9개의 다운스트림 작업에서 평균 정확도를 0.62 포인트 향상시킨다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">linear-attention</span><span class="taxonomy-chip">recurrent-state</span><span class="taxonomy-chip">long-context</span>    </div>
@@ -742,7 +621,7 @@ min="2026-08-31" max="2026-11-28"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-11-18</span>      <span class="item-metric">▲ 127</span>
+<span class="item-date">2026-11-18</span>      <span class="item-metric">▲ 129</span>
 <span class="item-authors">Yuhe Liu 외</span>    </div>
 <p class="item-summary">Jeveration는 System One 모델을 사용해 고품질 이미지를 단일 순방향 패스에서 생성하는 방법을 다룬다. 이 모델은 동결된 비전-언어 모델을 기반으로, 시각-언어 지식을 이미지 생성에 재활용한다. 글로벌 일관성을 유지하기 위해 모든 위치를 공유된 랜덤 상태에 조건화한다. 실험 결과, Jeveration은 512x512 이미지를 78ms에 생성하며, 기존 통합 모델보다 최대 122배 빠르다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">vision-language</span><span class="taxonomy-chip">image-generation</span><span class="taxonomy-chip">holistic-prediction</span>    </div>
@@ -753,8 +632,8 @@ min="2026-08-31" max="2026-11-28"
 <footer>
   <div class="footer-inner">
     <dl>
-      <dt>데이터 기준일</dt><dd>2026-11-28</dd>
-      <dt>생성 시각</dt><dd>2026-11-28 12:05 KST</dd>
+      <dt>데이터 기준일</dt><dd>2026-11-29</dd>
+      <dt>생성 시각</dt><dd>2026-11-29 12:05 KST</dd>
     </dl>
     <nav><a href="index.html">최신</a><a href="archive/index.html">지난 뉴스 전체</a></nav>
   </div>

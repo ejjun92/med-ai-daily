@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medical AI Daily — 2026-12-18</title>
+<title>Medical AI Daily — 2026-12-19</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -339,10 +339,10 @@ footer {
   <div class="hero-inner">
     <div class="icon">🧠</div>
     <h1><span class="title-line">Medical AI Daily</span></h1>
-    <div class="subtitle">2026-12-18 — 의료 AI 큐레이션</div>
+    <div class="subtitle">2026-12-19 — 의료 AI 큐레이션</div>
     <div class="stats">
       <span>게시 40건</span>
-<span>뇌신호 AI 10</span><span>수술영상 2</span><span>딥러닝 방법론 11</span><span>EHR·임상 시계열 9</span><span>의료영상 AI 8</span>      <span>소스 3개</span>
+<span>뇌신호 AI 7</span><span>수술영상 2</span><span>딥러닝 방법론 12</span><span>EHR·임상 시계열 10</span><span>의료영상 AI 9</span>      <span>소스 3개</span>
       <span>매일 12:00 KST 업데이트</span>
       <span>중요도 정렬</span>
     </div>
@@ -357,8 +357,8 @@ footer {
     <form class="archive-controls" id="archive-form">
       <label class="visually-hidden" for="archive-date">날짜 선택</label>
       <input class="archive-date" id="archive-date" type="date"
-min="2026-08-31" max="2026-12-18"
-             value="2026-12-18" required>
+min="2026-08-31" max="2026-12-19"
+             value="2026-12-19" required>
       <button class="action-button" type="submit">기록 열기 ↗</button>
     </form>
     <div class="secondary-links">
@@ -375,7 +375,7 @@ min="2026-08-31" max="2026-12-18"
     e.preventDefault();
     var d = document.getElementById('archive-date').value;
     // 오늘치는 아카이브가 아니라 최신 페이지다.
-    if (d === "2026-12-18") { window.location.href = "index.html"; return; }
+    if (d === "2026-12-19") { window.location.href = "index.html"; return; }
     if (d) window.location.href = "archive/" + encodeURIComponent(d) + '.html';
   });
 })();
@@ -513,121 +513,88 @@ min="2026-08-31" max="2026-12-18"
 <div class="section">
   <div class="section-header">
     <h2>🧠 뇌신호 AI
-      <span class="count">10</span>
+      <span class="count">7</span>
     </h2>
   </div>
   <div class="subsection">⚡ EEG/MEG Decoding &amp; BCI</div>
   <div class="item starred">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25948v1" target="_blank" rel="noopener">Few-Shot Cross-Day Neural Decoding of Attempted Handwriting</a>    </div>
+<a href="http://arxiv.org/abs/2612.28615v1" target="_blank" rel="noopener">AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Yue Chen 외 2인</span>    </div>
-    <p class="item-summary">인트라코르티컬 뇌-컴퓨터 인터페이스(iBCIs)의 세션 간 성능 저하 문제를 다룬다. 세션별 입력 계층을 사용하지 않고 gated recurrent unit (GRU) 디코더를 학습한 후, Model-Agnostic Meta-Learning (MAML) 변형을 사용해 세션 적응을 위한 입력 정렬기를 최적화한다. 이 방법은 3개의 캘리브레이션 문장만으로 7.41%의 단어 오류율(WER)을 달성한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
+<span class="item-authors">Qilin Li 외 4인</span>    </div>
+    <p class="item-summary">EEG 감정 인식에서 다중 스케일 증거 획득을 다룬다. 초기 클래스 로짓을 제공하는 앵커와 그래프 제약된 액터-크리틱을 사용해 순차적 계층적 증거를 수집한다. 네 데이터셋에서 0.54-0.71% 포인트의 성능 향상을 보이고, MPED에서 66.81%의 정확도를 달성한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">few-shot-learning</span><span class="taxonomy-chip">neural-decoding</span><span class="taxonomy-chip">meta-learning</span><span class="taxonomy-chip taxonomy-venue">NeurIPS 2026</span>    </div>
+<span class="taxonomy-chip">eeg-emotion-recognition</span><span class="taxonomy-chip">sequential-hierarchical-evidence</span><span class="taxonomy-chip">actor-critic</span><span class="taxonomy-chip taxonomy-venue">ICLR 2027</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25973v1" target="_blank" rel="noopener">ForceMixer: Interaction-Regulated Token Mixing for Redundant Multi-Channel Time Series</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jun Ye 외 1인</span>    </div>
-    <p class="item-summary">EEG, ECG, EMG와 같은 다중 채널 시간 시리즈의 중복된 토큰 문제를 다룬다. 토큰 업데이트를 세 가지 힘(자기 증거, 유사 토큰 모으기, 중복 분리)으로 재구성하는 ForceMixer를 사용한다. 다중 채널 벤치마크에서 기존 모델을 능가하고, 표현 다양성을 유지하며 관련 토큰을 선택적으로 집계한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">interaction-regulated</span><span class="taxonomy-chip">token-mixing</span><span class="taxonomy-chip">multi-channel-time-series</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26306v1" target="_blank" rel="noopener">PI-EMG: Enhancing Surface Electromyographic Decoding using Privileged Information</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Hannah Y. Lee 외 4인</span>    </div>
-    <p class="item-summary">sEMG 손 포즈 디코딩을 위한 generic 모델 훈련을 다룬다. 초기 포즈 조건화와 Metadata-conditioned Layers (McLayers)를 사용한다. emg2pose 벤치마크에서 causal sEMG 디코딩 오류를 8.8% - 16.4% 감소시켜 새로운 state-of-the-art를 달성한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">privileged-information</span><span class="taxonomy-chip">semg</span><span class="taxonomy-chip">emg2pose</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26484v1" target="_blank" rel="noopener">CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Ah-Yeong Jeong 외 1인</span>    </div>
-    <p class="item-summary">EEG 기반의 뇌 활동 기록에서 Transformer의 계산 비용 문제와 공간적 조직 및 채널 간 상호작용 모델링의 한계를 해결한다. CHORD는 Cross-Channel Low-Rank Coupling(CLC)을 사용하여 채널별 시간 동적과 채널 간 상호작용을 동시에 포착한다. 13개의 다운스트림 작업에서 17개의 공개 데이터셋에 걸쳐 최고의 성능을 보여, 임상 및 BCI 환경에서의 적용 가능성을 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">eeg-foundation-model</span><span class="taxonomy-chip">state-space-models</span><span class="taxonomy-chip">cross-channel-coupling</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26612v1" target="_blank" rel="noopener">NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Rashmi Thimmaraju 외 1인</span>    </div>
-    <p class="item-summary">중증우울장애(MDD)의 신뢰성 있는 뇌생리학적 바이오마커를 찾는 것을 다룬다. 통계적 연관성 테스트, 시간적 안정성 평가, 독립적 외부 복제, 그리고 순열 검증된 머신러닝을 사용한다. NEMAR 코호트에서 Fp1과 Fp2의 전두 베타파 연관성이 방향성과 통계적 유의성을 유지하며, 이는 독립적인 우울증 켠에서5에서 Fp1과 Fp2의 전두 베타파 연관성이 방향성과 통계적 유의성을 유지하며, 분류기는 58.2%의 균형 정확도와 0.6272의 ROC AUC를 달성한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">neurophysiological-biomarker</span><span class="taxonomy-chip">frontal-eeg</span><span class="taxonomy-chip">major-depressive-disorder</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27307v1" target="_blank" rel="noopener">Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Ghazaleh Khodabandelou 외 2인</span>    </div>
-    <p class="item-summary">뇌 전기 신호 패턴을 통해 발작 시작 영역을 찾는 문제를 다룬다. SMANet 모델은 원시 파형과 Morlet 시간-주파수 특징을 결합해 4개의 8개 학습된 프로토타입 뱅크에 각 기록 윈도우를 할당하고, 신호에 따라 게이트가 각 뱅크의 기여도를 가중화한다. Omni-iEEG 데이터셋에서 SMANet은 AUROC 0.855를 달성해 원시 파형 기준  .</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">seizure-onset-zone</span><span class="taxonomy-chip">multi-view-prototype</span><span class="taxonomy-chip">implicit-graph</span>    </div>
-  </div>
-  <div class="subsection">💬 Brain-to-Language &amp; Multimodal Decoding</div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27718v1" target="_blank" rel="noopener">Structured Brain-to-Image Decoding via Manifold Alignment</a>    </div>
+<a href="http://arxiv.org/abs/2612.28299v1" target="_blank" rel="noopener">Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Zhiqi Lin 외 6인</span>    </div>
-    <p class="item-summary">인간 뇌 활동에서 시각 정보를 이미지로 디코딩하는 문제를 다룬다. 뇌 활동 측정치, 잠재 시각 표현, 생성 잠재 변수를 구조화된 표현 공간으로 모델링하고 미분기하학 개념을 사용하여 그 관계를 분석한다. Manifold-Aligned Mapper (M2A)를 구현하여 구조화된 매핑을 근사하고, 저랭크 적응을 통해 경량 생성자 적응을 수행한다. 실험 결과, 잠재 예측 정확도 향상과 기존 방법과 견줄 만한 의미적 재구성 품질을 보여준다.</p>
+<span class="item-authors">Jaime Delgado Saa 외 2인</span>    </div>
+    <p class="item-summary">EEG로 어떤 이미지를 보고 있는지 파악하는 문제를 다룬다. 중간 수준의 시각 구조 표현이 의미 임베딩보다 우수함을 다양한 데이터셋과 참가자에서 확인한다. 대조적 목표를 반복 시험에 맞게 수정하고, 단일 시험으로 학습하여 THINGS-EEG2에서 87.5%의 Top-1 정확도를 달성한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">brain-to-image</span><span class="taxonomy-chip">manifold-alignment</span><span class="taxonomy-chip">differential-geometry</span>    </div>
+<span class="taxonomy-chip">mid-level-visual-statistics</span><span class="taxonomy-chip">eeg-image-retrieval</span><span class="taxonomy-chip">contrastive-objective</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28754v1" target="_blank" rel="noopener">Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Kilichbek Haydarov 외 6인</span>    </div>
+    <p class="item-summary">EEG-to-image retrieval에서 새로운 사용자에 대한 일반화 문제를 다룬다. 사용자의 단기 무라벨 기록을 활용한 Brain-Guided Personalized Calibration (BrainPC)를 사용한다. THINGS-EEG2 데이터셋에서 13개의 EEG 인코더의 정확도를 2.5~2.7포인트 향상시키며, 라벨 데이터 절반으로 전체 데이터를 능가하는 성능을 보인다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">eeg-to-image-retrieval</span><span class="taxonomy-chip">brainpc</span><span class="taxonomy-chip">hubness-correction</span>    </div>
   </div>
   <div class="subsection">🔗 Cross-Subject Generalization &amp; Neural Alignment</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26929v1" target="_blank" rel="noopener">Human brain maps shape psychological response profiles in LLMs</a>    </div>
+<a href="http://arxiv.org/abs/2612.28320v1" target="_blank" rel="noopener">Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Leo Chi U Seak 외 2인</span>    </div>
-    <p class="item-summary">인간 뇌 지도가 대형 언어 모델의 심리적 질문naire 응답에 어떻게 영향을 미치는지 조사한다. 기능적 뇌 영상 연구에서 유래한 코티컬 지도를 사용해 중립적 텍스트에 대한 예측 뇌 반응을 맞추는 어댑터를 훈련한다. 우울증과 불안 관련 지도는 각각 두 가지 질문naire에서 증상 인정을 증가시키지만, 공감 질문naire에는 거의 변화가 없다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Maria K. Tzevelekou 외 2인</span>    </div>
+    <p class="item-summary">언어 모델이 읽기 중인 뇌의 신경 활동을 예측할 수 있는 능력을 다룬다. Pythia와 Gemma-3을 단어 수준의 EEG와 비교하고, sparse autoencoders를 사용하여 관찰된 일치를 분해한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">brain-maps</span><span class="taxonomy-chip">large-language-models</span><span class="taxonomy-chip">psychological-questionnaires</span>    </div>
+<span class="taxonomy-chip">language-models</span><span class="taxonomy-chip">neural-activity</span><span class="taxonomy-chip">sparse-autoencoders</span><span class="taxonomy-chip taxonomy-venue">NeurIPS 2026</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26024v1" target="_blank" rel="noopener">Micro-Saccadic Response Forensics: Separating Probing Dynamics from Connectome Wiring</a>    </div>
+<a href="http://arxiv.org/abs/2612.28496v1" target="_blank" rel="noopener">Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Abhineet Kumar Pandey 외 1인</span>    </div>
-    <p class="item-summary">Fly eyes의 작은 고정 운동을 이용해 이미지의 수정된 부분을 감지하는 방법을 다룬다. 이미지를 1픽셀씩 이동시키고, 65-type FlyVis connectome으로 구성된 셀 타입 인코더로 인코딩하여 특징을 재정렬하고 불일치를 기록한다. 훈련에서 본 적 없는 편집 연산에 대해 픽셀 F1을 0.199에서 0.617로 향상시킨다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Omer Shalev 외 1인</span>    </div>
+    <p class="item-summary">뇌 내부 기록이 fMRI로 흐려지는 신경 집단을 분석하는 데 도움이 되는지 조사한다. ECoG에서 얻은 15명 환자의 데이터와 fMRI에서 얻은 10명의 응답 데이터를 사용한다. ECoG 기반의 회귀 분석은 fMRI 데이터에서 새로운 소리를 80%의 경우에 맞추는데 성공하며, 이는 fMRI 데이터만 사용할 때보다 향상된 결과다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">micro-saccadic-response</span><span class="taxonomy-chip">forensic-measurement</span><span class="taxonomy-chip">connectome-wiring</span>    </div>
+<span class="taxonomy-chip">intracranial-recordings</span><span class="taxonomy-chip">fmri</span><span class="taxonomy-chip">natural-sounds</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27075v1" target="_blank" rel="noopener">Are we aligned yet?</a>    </div>
+<a href="http://arxiv.org/abs/2612.28298v1" target="_blank" rel="noopener">Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer&#39;s Disease Classification</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Shiyun Dong 외 2인</span>    </div>
-    <p class="item-summary">대형 언어 모델(LLMs)의 활성화 패턴이 인간 뇌 반응을 예측할 수 있다는 연구를 다룬다. LLMs와 뇌의 계산 방식이 유사하다는 주장은 방법론적 근거가 약하다. 제시된 정합성은 다양한 혼란 요인에 의해 과대평가되며, 제어된 테스트에서 공유 메커니즘 주장은 실패한다. LLMs 관찰을 바탕으로 인간 인지에 대한 결론을 내리기 위한 설계 원칙을 제시한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
+<span class="item-authors">Kaouther Mouheb 외 7인</span>    </div>
+    <p class="item-summary">3095개의 T1 가중 MRI 스캔과 6개의 의료 기반 foundation models을 사용해 Alzheimer&#39;s disease 분류에서 코호트 간 일반화 성능을 조사한다. 코호트 분리성과 일반화 간의 관계를 선형 혼합 효과 모델로 분석한다. 코호트 분리성이 높을수록 외부 AUC는 낮아지며, 이는 모든 FMs에 걸쳐 일관되게 나타난다. 코호트 분리성은 의료 분야와 무관하다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">brain-llm-alignment</span><span class="taxonomy-chip">llmorphism</span><span class="taxonomy-chip">cognitive-theory</span>    </div>
+<span class="taxonomy-chip">medical-foundation-models</span><span class="taxonomy-chip">cross-cohort-generalization</span><span class="taxonomy-chip">alzheimers-disease-classification</span>    </div>
+  </div>
+  <div class="subsection">🧬 Brain Signal Representation &amp; Foundation Models</div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28624v1" target="_blank" rel="noopener">DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
+<span class="item-authors">Yik San Cheng 외 2인</span>    </div>
+    <p class="item-summary">대규모 칼슘 영상 기록의 효율적 저장과 모델링을 다룬다. 이 연구는 binary spherical quantization과 structured neural dynamics 모델을 통합한 두 단계 프레임워크를 제안한다. 마우스 시각피질 데이터셋에서 1.41%, 1.15%, 3.62%의 상대적 성능 향상을 보여, 신경 상태 진화 모델링이 정보 보존을 개선할 수 있음을 시사한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">neural-compression</span><span class="taxonomy-chip">dynamics-guided</span><span class="taxonomy-chip">population-activity</span>    </div>
   </div>
 </div>
 <div class="section">
@@ -639,350 +606,383 @@ min="2026-08-31" max="2026-12-18"
   <div class="subsection">🎬 Surgical Scene Understanding</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26170v1" target="_blank" rel="noopener">SurgTTE: Distributional Time-to-Event Modeling for Online Surgical Workflow Anticipation</a>    </div>
+<a href="http://arxiv.org/abs/2612.29012v1" target="_blank" rel="noopener">TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Weiyao Tao 외 6인</span>    </div>
-    <p class="item-summary">수술 워크플로우 예측을 다룬다. SurgTTE는 이벤트와 시간 전환에 대한 경쟁 위험 공동 분포를 예측하는 온라인 프레임워크를 사용한다. 두 개의 공개 백내장 데이터셋에서 다음 단계 정확도를 각각 6.6점과 6.8점 향상시키고, D99 데이터셋에서는 정확도를 60.1%로 높이고 타이밍 오류를 21.7% 줄인다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">surgical-workflow</span><span class="taxonomy-chip">time-to-event</span><span class="taxonomy-chip">distributional-modeling</span>    </div>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Leonardo Pampaloni 외 1인</span>    </div>
+    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
+  <div class="subsection">📹 Surgical VLP &amp; Foundation Model</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26522v1" target="_blank" rel="noopener">DELTA: Dense Long-Term Action Anticipation from Procedural Transcripts</a>    </div>
+<a href="http://arxiv.org/abs/2612.29123v1" target="_blank" rel="noopener">EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Elena Bueno-Benito 외 2인</span>    </div>
-    <p class="item-summary">Dense long-term action anticipation (DLTA)를 다룬다. DELTA는 비디오 전사만을 사용하여 시간 정렬, 분할, 예측을 통합한 encoder-decoder 아키텍처를 사용한다. 세 가지 보조 목표를 통해 약한 주석으로도 뛰어난 성능을 보이며, Breakfast 데이터셋에서 완전 주석 방법과 비교해도 유사한 정확도를 달성한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Taoyu Wu 외 7인</span>    </div>
+    <p class="item-summary">내시경 동영상을 통해 수술 중 내비게이션, 증강현실, 수술 후 분석에 필요한 변형 조직 상태와 내시경 궤적을 재구성하는 문제를 다룬다. 시간 기반 앵커링 Gaussian을 사용하여 이전 조직 상태를 유지하고 일시적인 변화를 처리한다. StereoMIS, EndoNeRF, SurgTAP-3D에서 8가지 방법과 비교해 렌더링 품질과 카메라 궤적 정확도에서 최고 성능을 보인다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">dense-action-anticipation</span><span class="taxonomy-chip">video-transcripts</span><span class="taxonomy-chip">encoder-decoder</span>    </div>
+<span class="taxonomy-chip">endoscopic-video</span><span class="taxonomy-chip">4d-reconstruction</span><span class="taxonomy-chip">time-anchored-gaussians</span>    </div>
   </div>
 </div>
 <div class="section">
   <div class="section-header">
     <h2>⚙️ 딥러닝 방법론
-      <span class="count">11</span>
+      <span class="count">12</span>
     </h2>
-  </div>
-  <div class="subsection">📊 Uncertainty Quantification &amp; Calibration</div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27713v1" target="_blank" rel="noopener">REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jian Hu 외 9인</span>    </div>
-    <p class="item-summary">비동기 강화학습에서 발생하는 weight lag와 kernel mismatch 문제를 다룬다. REINFORCE-K는 unclipped importance sampling에 forward-KL penalty를 추가하여 학습의 불안정성을 해결한다. 35B mixture-of-experts 모델에서 최고의 성능을 보이고, 9B 모델에서도 안정적으로 학습을 유지한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">asynchronous-rl</span><span class="taxonomy-chip">kl-regularization</span><span class="taxonomy-chip">importance-sampling</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25866v1" target="_blank" rel="noopener">Near-Optimal Regret in U-Calibration for Every Proper Loss</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Rafael Frongillo 외 3인</span>    </div>
-    <p class="item-summary">U-calibration에 대한 연구를 다룬다. 모든 적절한 손실 함수에 대해 서브선형 후회를 보장하는 단일 알고리즘을 제안한다. 이 알고리즘은 모든 적절한 손실에 최적의 후회를 달성하며, 특히 일반적인 손실 클래스에 대해 $K\log T$ 간극을 제거한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">u-calibration</span><span class="taxonomy-chip">online-forecasting</span><span class="taxonomy-chip">proper-loss</span>    </div>
   </div>
   <div class="subsection">🌐 Foundation Models &amp; Open-Vocabulary Perception</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27717v1" target="_blank" rel="noopener">TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition</a>    </div>
+<a href="http://arxiv.org/abs/2612.28023v1" target="_blank" rel="noopener">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Shanmukha Vellamcheti 외 1인</span>    </div>
-    <p class="item-summary">Open-world activity recognition에서 predefined candidate vocabularies 없이 동작을 식별하는 문제를 다룬다. TICK은 label-free reinforcement learning framework로, unlabeled videos에서 활동 인식을 학습한다. 이 framework는 동일 비디오의 순간들 간에 생성된 가설의 지원을 대조하고, 4B 모델은 122B 모델을 능가하며, 다양한 데이터셋에서의 정확도 향상을 보인다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">self-supervised</span><span class="taxonomy-chip">activity-recognition</span><span class="taxonomy-chip">unlabeled-videos</span>    </div>
+<span class="item-authors">Shuo Jin 외 6인</span>    </div>
+    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27728v1" target="_blank" rel="noopener">Don&#39;t Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose</a>    </div>
+<a href="http://arxiv.org/abs/2612.28135v1" target="_blank" rel="noopener">TeDiff: Test-Time Diffusion for Open-Set 2D-3D Cross-Modal Retrieval</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Shanmukha Vellamcheti 외 1인</span>    </div>
-    <p class="item-summary">자유형식 답변 평가를 다룬다. 31개 공개 데이터셋에서 원자적 감독을 받은 0.8B 다모달 판정자 VANTAJ를 소개한다. VANTAJ는 올바른 비슷한 표현과 관련된 오류를 구별하며, 24개 기존 벤치마크에서 최고 성능을 달성한다.</p>
+<span class="item-authors">Xianhe Li 외 4인</span>    </div>
+    <p class="item-summary">2D-3D 교차모달 검색에서 미리 정의되지 않은 카테고리에 대한 일반화 문제를 다룬다. Test-Time Diffusion (TeDiff) 프레임워크를 사용하여 테스트 시점에 미리 보지 못한 갤러리의 이웃 구조를 활용한다. 이를 통해 시맨틱 이동을 완화하고, 기존 방법보다 mAP에서 각각 24.36%와 25.54% 향상된 성능을 달성한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">atomic-supervision</span><span class="taxonomy-chip">multimodal-judge</span><span class="taxonomy-chip">offbyone-act</span>    </div>
+<span class="taxonomy-chip">cross-modal-retrieval</span><span class="taxonomy-chip">test-time-diffusion</span><span class="taxonomy-chip">open-set</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28227v1" target="_blank" rel="noopener">Composable and Exact Context Parallelism for Million-Token LLM Training</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Honghao Ma 외 1인</span>    </div>
+    <p class="item-summary">백만 토큰 시퀀스로 대형 언어 모델을 훈련하는 문제를 다룬다. 모듈별 계약을 정식화하고, 6가지 모델 모듈을 5가지 CP 계획으로 매핑하며, 각 클래스가 전체 시퀀스에 대해 수치적으로 정확한 표현을 갖도록 한다. 실제 모델은 하나의 훈련 단계에서 여러 계획을 사용하며, 이를 조합하기 위한 7가지 정확성 조건을 제시한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">context-parallelism</span><span class="taxonomy-chip">large-language-models</span><span class="taxonomy-chip">sparse-attention</span>    </div>
   </div>
   <div class="subsection">🧩 Multimodal &amp; Self-Supervised Representation</div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.27992v1" target="_blank" rel="noopener">Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Huaijie Wang 외 6인</span>    </div>
+    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28168v1" target="_blank" rel="noopener">Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Zinan Liu 외 3인</span>    </div>
+    <p class="item-summary">대규모 Vision-Language Models(VLMs)의 다중 모달 이해를 저전력 환경에서 구현하는 방법을 다룬다. SpikeVLM이라는 end-to-end spike-guided knowledge distillation framework를 사용하여 연속적인 다중 모달 표현을 이벤트 기반의 스파이킹 아키텍처로 변환한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">spiking-neural-networks</span><span class="taxonomy-chip">knowledge-distillation</span><span class="taxonomy-chip">multimodal-reasoning</span>    </div>
+  </div>
+  <div class="subsection">🎨 Generative Modeling &amp; Editing</div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.27924v1" target="_blank" rel="noopener">What Limits Few-Step Diffusion Bridge Sampling?</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Sankarshana Venugopal 외 2인</span>    </div>
+    <p class="item-summary">diffusion bridge 모델의 training-free sampler들이 성공과 실패를 보이는 이유를 분석한다. 각 sampler를 단계별로 가중된 denoiser의 적분으로 근사하여, 좌표, 보간 기저, 평가 노드를 개별적으로 검토한다. HOBS는 이러한 분석을 바탕으로 8 NFE에서 FID를 6.7%에서 47.4%까지 감소시키는 성능을 보인다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">few-step-diffusion</span><span class="taxonomy-chip">bridge-sampling</span><span class="taxonomy-chip">numerical-integration</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.27995v1" target="_blank" rel="noopener">MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Huimin Liu 외 8인</span>    </div>
+    <p class="item-summary">Diffusion Transformer의 비ideo 생성 성능을 향상시키기 위해, Curvature-Adaptive Scheduling과 Entropy-Aware Sparse Linear Attention을 통합한 MICA 프레임워크를 제안한다. 이를 통해 720p 비ideo 생성 시 Wan2.1-14B와 LingBot-1.3B에서 각각 12.42배와 7.53배의 속도 향상을 달성하며, VBench 점수는 각각 1.79점과 0.94점 내에서 유지된다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">multi-resolution-inference</span><span class="taxonomy-chip">curvature-adaptive-scheduling</span><span class="taxonomy-chip">entropy-aware-attention</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28061v1" target="_blank" rel="noopener">GenLoop: Adaptive Looped Diffusion Transformer for Video Generation</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Shuyao Shang 외 7인</span>    </div>
+    <p class="item-summary">비디오 생성 과정에서의 노이즈 제거 난이도 변화를 다룬다. 다이나믹 계산 깊이 할당을 위한 Looped Video DiT 프레임워크를 사용한다. GenLoop는 생성 상태에 따라 계산 깊이를 조절하고, 이는 생성 품질과 계산 비용을 균형 잡는 정책 최적화를 통해 성능을 향상시킨다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">video-generation</span><span class="taxonomy-chip">adaptive-computation</span><span class="taxonomy-chip">sequential-decision-making</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28221v1" target="_blank" rel="noopener">Koopman-Guided Diffusion for Probabilistic Time Series Forecasting</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Haokai Wang 외 4인</span>    </div>
+    <p class="item-summary">확률적 시간 시리즈 예측에서 확산 모델의 성공에도 불구하고, 기존의 노이즈 주입은 시간 데이터의 연속성을 해칠 수 있다. 이를 해결하기 위해 Koopman-Guided Diffusion (KoopDiff) 프레임워크를 제시하며, 이는 Koopman 연산자 이론을 기반으로 복잡한 시계열 의존성을 선형화하는 동적 안정 공간을 생성한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">time-series-forecasting</span><span class="taxonomy-chip">koopman-operator</span><span class="taxonomy-chip">diffusion-models</span>    </div>
+  </div>
+  <div class="subsection">🛡 Robustness &amp; Domain Generalization</div>
   <div class="item starred">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27757v1" target="_blank" rel="noopener">Generalizing Multi-Modal Learning with Causal Complete Cause Discovery</a>    </div>
+<a href="http://arxiv.org/abs/2612.27960v1" target="_blank" rel="noopener">Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Jingyao Wang 외 5인</span>    </div>
-    <p class="item-summary">Multi-Modal Learning의 효과적인 표현 학습을 다룬다. Causal Complete Cause ($C^3$)를 사용하여 표현의 충분성과 필수성을 측정한다. 이론적 분석과 다양한 벤치마크에서의 실험을 통해 그 효과와 견고성을 검증한다.</p>
+<span class="item-authors">Zhimin Mei 외 10인</span>    </div>
+    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">multi-modal-learning</span><span class="taxonomy-chip">causal-discovery</span><span class="taxonomy-chip">c3-risk</span><span class="taxonomy-chip taxonomy-venue">TPAMI</span>    </div>
+<span class="taxonomy-chip taxonomy-venue">NeurIPS 2026</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27824v1" target="_blank" rel="noopener">PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding</a>    </div>
+<a href="http://arxiv.org/abs/2612.27927v1" target="_blank" rel="noopener">What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Eunji Chon 외 2인</span>    </div>
-    <p class="item-summary">360° 팬오라믹 이미지에서 공간 왜곡과 경계 불연속 문제를 다룬다. PanoViT는 접선 패치 샘플링을 조정하여 겹침을 줄이고, 3D RoPE를 도입하여 연속적인 구면 기하학을 위치 인코딩에 통합한다. 실험에서 PanoViT는 기존 방법보다 우수한 성능을 보이며, 패치 수를 36.1% 줄여 효율성을 크게 향상시킨다.</p>
+<span class="item-authors">Chengguo Zhang 외 4인</span>    </div>
+    <p class="item-summary">강력한 이미지 워터마크를 이해하기 위한 표현 마진을 다룬다. 비트 디코딩을 이진 분류로 정식화하고 약한 비트를 강화하여 미리 정의된 노이즈 레이어 없이 새로운 공격에 대한 견고성을 향상시킨다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">panoramic-images</span><span class="taxonomy-chip">vision-transformers</span><span class="taxonomy-chip">spherical-geometry</span>    </div>
-  </div>
-  <div class="subsection">🎨 Generative Modeling &amp; Editing</div>
-  <div class="item starred">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25958v1" target="_blank" rel="noopener">Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Lionel Deng 외 11인</span>    </div>
-    <p class="item-summary">90초 2K 해상도 비디오 생성을 위한 PixVerse-Omni를 소개한다. Flow-Adaptive Sparse Attention과 Pix-MoE를 사용해 100만 토큰 이상의 스페이티오템포럴 컨텍스트를 처리한다. 다중 모달 훈련과 최적화된 추론 스택으로 비디오 품질을 유지하면서 계산 비용을 60% 줄인다. 2026년 12월 15일 Artificial Analysis 리더보드에서 text5 PixVerse-Omni는 텍스트-비디오 트랙에서 1위를 차지하고, 모든 4개 비디오 트랙에서 상위 2위를 기록한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">omni-modal-video</span><span class="taxonomy-chip">sparse-attention</span><span class="taxonomy-chip">multimodal-training</span>    </div>
+<span class="taxonomy-chip">robust-watermarking</span><span class="taxonomy-chip">representation-margins</span><span class="taxonomy-chip">binary-classification</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27729v1" target="_blank" rel="noopener">The Jacobian Energy Deficit in Generative Modeling</a>    </div>
+<a href="http://arxiv.org/abs/2612.28013v1" target="_blank" rel="noopener">StreamDelta: Computing Only What Changes in Streaming Video LLMs</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Konpat Preechakul 외 6인</span>    </div>
-    <p class="item-summary">noise-to-image 생성 모델의 학습 어려움, 많은 샘플링 단계 필요성, 가이드의 효과를 연결하는 Jacobian Energy (JE)를 다룬다. JE는 노이즈-이미지 맵의 스트레칭 정도를 측정하며, JE가 높을수록 모델의 성능이 좋다. JE 부족을 줄이고 생성을 개선하기 위해 저 JE 노이즈 선택, 더 높은 JE를 제공하는 모델 사용, JE 요구가 적은 데이터 사용을 제안한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">jacobian-energy</span><span class="taxonomy-chip">generative-modeling</span><span class="taxonomy-chip">neural-networks</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27736v1" target="_blank" rel="noopener">Inference Scaling</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Xiangyu Chang 외 9인</span>    </div>
-    <p class="item-summary">Test-time scaling을 다룬다. Inference Scaling은 reinforcement learning의 아이디어를 활용해 multi-sample feedback을 현재 문제에 적용하는 training-free 알고리즘을 제안한다. 다양한 모델과 벤치마크에서 기존 방법보다 정확도와 계산 효율성이 향상되며, 특히 내부 신호만으로도 18.3% 포인트의 성능 향상을 보인다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">inference-scaling</span><span class="taxonomy-chip">multi-sample-feedback</span><span class="taxonomy-chip">training-free-algorithm</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25853v1" target="_blank" rel="noopener">RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Kaifeng Pang 외 3인</span>    </div>
-    <p class="item-summary">실제istic noise synthesis를 통해 저조도 RAW denoiser의 대규모 훈련을 가능하게 하는 방법을 다룬다. RAPID는 physics-based noise prior로부터 real sensor noise distribution까지의 transport dynamics를 학습하는 conditional flow matching을 사용한다. 이 접근은 합성 데이터 생성 비용을 줄이고, 33.5배 더 빠른 sampling 속도를 제공하며, 제한된 paired training 데이터에서도 우수한 성능을 유지한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">raw-noise-synthesis</span><span class="taxonomy-chip">physics-initialized-dynamics</span><span class="taxonomy-chip">low-light-denoising</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25882v1" target="_blank" rel="noopener">ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Wenchuan Wang 외 7인</span>    </div>
+<span class="item-authors">Yuhua Wen 외 5인</span>    </div>
     <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
 </div>
 <div class="section">
   <div class="section-header">
     <h2>📈 EHR·임상 시계열
-      <span class="count">9</span>
+      <span class="count">10</span>
     </h2>
   </div>
   <div class="subsection">🧾 EHR Sequence Modeling &amp; Patient Trajectory</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26290v1" target="_blank" rel="noopener">FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities</a>    </div>
+<a href="http://arxiv.org/abs/2612.28175v1" target="_blank" rel="noopener">WeLA: Everything as Evidence for Local Personal Agents</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jinshuai Gu 외 11인</span>    </div>
-    <p class="item-summary">61,140개의 태아 심박수(FHR) 기록을 사용해 FHRFounder라는 기반 모델을 개발한다. 다양한 분류 작업에서 FHR의 예측 가치를 조사하며, 특히 다태아, 조산, 제왕절개, 저체중 출생 등에 대해 AUROC 0.70 이상의 성능을 보인다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Zhiqiang Yuan 외 11인</span>    </div>
+    <p class="item-summary">장기적인 개인 데이터를 활용한 맞춤형 지원 기회를 다룬다. WeLA는 증거 기반의 장치로, 증거를 등록하고 분류하며, 증거의 활용과 회수를 관리한다. WeLA는 증거 추적 데이터셋에서 매크로 증거 F1과 답변 품질에서 평균 26.8% 향상을 보인다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">fetal-heart-rate</span><span class="taxonomy-chip">foundation-model</span><span class="taxonomy-chip">clinical-outcomes</span>    </div>
+<span class="taxonomy-chip">personal-agents</span><span class="taxonomy-chip">evidence-grounded</span><span class="taxonomy-chip">context-management</span>    </div>
+  </div>
+  <div class="subsection">📉 Clinical Time Series &amp; Monitoring</div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28196v1" target="_blank" rel="noopener">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Haokai Wang 외 5인</span>    </div>
+    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26470v1" target="_blank" rel="noopener">CardioQuery: A query-driven cardiovascular foundation model unifying waveform prediction and representation transfer</a>    </div>
+<a href="http://arxiv.org/abs/2612.28547v1" target="_blank" rel="noopener">Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Bo Cui 외 3인</span>    </div>
-    <p class="item-summary">Cardiovascular 모니터링에서 누락된 채널과 모달리티로 인한 정보 제약을 다룬다. 17.3백만 개의 파형 윈도우를 기반으로 사전 학습된 CardioQuery는 117백만 파라미터 모델로 ECG, PPG, ABP의 재구성과 교차 모달 예측을 수행한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Eugene Kim 외 9인</span>    </div>
+    <p class="item-summary">pediatric anesthesia에서 발생하는 intraoperative hypoxemia를 다룬다. SNUH에서 pre-trained된 모델을 MGH로 이전하고, 100-1,000개의 local labels로 adapter를 학습한다. AUROC는 0.9679에서 0.7539로 떨어지지만, 1,000개의 local labels로 학습한 adapter는 0.8819를 달성하며, raw signal 표현을 변경하여 성능을 향상시킨다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">cardiovascular-monitoring</span><span class="taxonomy-chip">query-driven-model</span><span class="taxonomy-chip">waveform-prediction</span>    </div>
+<span class="taxonomy-chip">domain-adaptation</span><span class="taxonomy-chip">hypoxemia-prediction</span><span class="taxonomy-chip">pediatric-anesthesia</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27113v1" target="_blank" rel="noopener">Feature Selection for Trajectory Inference</a>    </div>
+<a href="http://arxiv.org/abs/2612.28628v1" target="_blank" rel="noopener">TRACE: Temporal Relevance Attribution for Clinical Explanations</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jing Wang 외 4인</span>    </div>
-    <p class="item-summary">고가치 예측 문제에서 생성되는 트래JECTORY를 다룬다. TRACE(TRajectory-Aligned Coupled Encoder)를 사용하여 판별적 특징 그룹을 선택하고, 공유 디코더를 통해 전체 곡선을 복원한다. 실험 결과, TRACE는 그룹 구조화된 트래JECTORY 선택의 가치와 평가 설계를 강조한다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">trajectory-inference</span><span class="taxonomy-chip">group-selection</span><span class="taxonomy-chip">covariance-weighted-loss</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="https://pubmed.ncbi.nlm.nih.gov/43198893/" target="_blank" rel="noopener">Synergy-aware medication recommendation with graph-semantic alignment.</a>    </div>
-    <div class="item-meta">
-      <span class="badge">PubMed</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Zhichen Zhou 외 4인</span>    </div>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">He-Kai Cheng 외 1인</span>    </div>
     <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
   <div class="subsection">📝 Clinical LLM &amp; Note Understanding</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27064v1" target="_blank" rel="noopener">TrialCopilot: An agentic AI system for target trial emulation using real-world data</a>    </div>
+<a href="http://arxiv.org/abs/2612.28533v1" target="_blank" rel="noopener">A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jonas Schröder 외 4인</span>    </div>
-    <p class="item-summary">TrialCopilot는 임상 질문을 체계적인 TTE로 변환하는 복잡한 과정을 자동화한다. TrialCopilot은 7개의 전문 에이전트로 구성되어 있으며, 데이터 프라이버시를 보호하면서 TTE를 설계하고 실행한다. SEER 데이터를 사용한 두 임상 응용에서, TrialCopilot은 발행된 연구를 재구성하고 새로운 TTE를 설계하여 일관된 결과를 제공한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Ella Zarandi 외 3인</span>    </div>
+    <p class="item-summary">대형 언어 모델(LLMs)의 의료 질문응답(QA) 성능을 평가하기 위한 종합적인 벤치마킹 및 평가 프레임워크를 다룬다. 17,592개의 QA 쌍으로 구성된 MedicineQuAD 데이터셋을 사용하여 16개의 LLM을 평가한다. 실험 결과, LLMs는 유창한 응답을 생성하지만, 도메인 특이성, 사실적 일관성, 안전성에 대한 추론에서 제약이 있음을 보여준다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">target-trial-emulation</span><span class="taxonomy-chip">real-world-data</span><span class="taxonomy-chip">clinical-decision-making</span>    </div>
+<span class="taxonomy-chip">medical-qa</span><span class="taxonomy-chip">large-language-models</span><span class="taxonomy-chip">benchmarking</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27149v1" target="_blank" rel="noopener">Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels</a>    </div>
+<a href="https://pubmed.ncbi.nlm.nih.gov/43206446/" target="_blank" rel="noopener">RDMA: cost effective agent-driven rare disease mining from electronic health records.</a>    </div>
     <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Jing Wang 외 5인</span>    </div>
-    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27408v1" target="_blank" rel="noopener">Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Zijian Xu 외 5인</span>    </div>
-    <p class="item-summary">자연어 처리 기반 의료 에이전트의 진료 경험을 증거로 바탕으로 하는 메모리로 개선하는 방법을 다룬다. 진료 후 각 진단 경로를 분석하여 후보 메모리를 생성하고, 이를 다른 환자에게 적용했을 때의 진단 결과를 비교하여 실증적 지지를 받은 후보만 활성 메모리로 저장한다. MedDialogRubrics에서 61.87%의 진단 정확도를 달성하여, 원시 경험에 비해 5.8⚗25.80% 포인트 더 높은 정확도를 보인다.</p>
+      <span class="badge">PubMed</span>
+<span class="item-date">2026-09-10</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">John Wu 외 2인</span>    </div>
+    <p class="item-summary">RDMA는 전문가가 없는 상황에서 전자 건강 기록의 구조화되지 않은 데이터로부터 희귀 질환을 추출하는 문제를 다룬다. RDMA는 약어 해석, 암시적 표현형 추론, Orphanet 및 HPO와의 연결을 위한 도구를 갖춘 양자화된 LLM을 사용한다. RDMA는 특정 작업 훈련 없이 기존 기준을 크게 능가하며, 추론 및 하드웨어 비용을 각각 최대 10배와 倍至0250250250~250자로 제한. 250자를 넘기지 마라. 이 논문은 대규모 언어 모델과 자기 지도 학습을 사용하여, [해결하려는하는 문제]를 다룬다. [핵심 방법·구조]를 사용한다. [결과 또는 의의].</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">evidence-governed-memory</span><span class="taxonomy-chip">clinical-diagnostic-agents</span><span class="taxonomy-chip">self-evolving-llm</span>    </div>
+<span class="taxonomy-chip">rare-disease-mining</span><span class="taxonomy-chip">unstructured-data</span><span class="taxonomy-chip">agent-driven</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27409v1" target="_blank" rel="noopener">Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction</a>    </div>
+<a href="https://pubmed.ncbi.nlm.nih.gov/43206448/" target="_blank" rel="noopener">Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial.</a>    </div>
     <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Zijian Xu 외 4인</span>    </div>
-    <p class="item-summary">텍스트화된 연속적인 전자건강기록(EHRs)을 분석하는 대형 언어 모델(LLMs)의 예측 정확도를 향상시키는 방법을 다룬다. 유사 환자 기록을 검색하여 환자별 맞춤형 컨텍스트를 제공하는 방법을 사용한다.</p>
+      <span class="badge">PubMed</span>
+<span class="item-date">2026-09-09</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Nicholas Rounding 외 11인</span>    </div>
+    <p class="item-summary">LLM 접근이 의사 임상 수행을 개선하는지 다룬다. GPT-4o 접근을 제공하거나 제공하지 않는 그룹으로 무작위 배정하여 실험한다. LLM 접근은 고소득, 중간소득, 저소득 국가 모두에서 의사 수행을 개선했으며, 특히 케냐에서 가장 큰 차이를 보였다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">ehr</span><span class="taxonomy-chip">llm</span><span class="taxonomy-chip">clinical-prediction</span>    </div>
+<span class="taxonomy-chip">llm-assistance</span><span class="taxonomy-chip">physician-performance</span><span class="taxonomy-chip">multi-country-trial</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27710v1" target="_blank" rel="noopener">Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks</a>    </div>
+<a href="https://pubmed.ncbi.nlm.nih.gov/43206472/" target="_blank" rel="noopener">A domain-specific large language model for evidence-based nursing: development and multi-method evaluation of EviNurse.</a>    </div>
+    <div class="item-meta">
+      <span class="badge">PubMed</span>
+<span class="item-date">2026-09-09</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Junyi Ruan 외 4인</span>    </div>
+    <p class="item-summary">EviNurse는 증거 기반 간호 실천을 지원하기 위한 도메인 특화 대형 언어 모델이다. Qwen3-32B를 기반으로 supervised fine-tuning과 retrieval-augmented generation을 사용해 개발되었다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">domain-specific-llm</span><span class="taxonomy-chip">evidence-based-nursing</span><span class="taxonomy-chip">multi-method-evaluation</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.27883v1" target="_blank" rel="noopener">Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 3/5"><span class="filled">★★★</span><span class="empty">★★</span></span>
-<span class="item-authors">Rohith Reddy Bellibatlu 외 2인</span>    </div>
-    <p class="item-summary">두 언어 모델 코더가 44개의 의료 AI 에이전트 벤치마크를 평가하는 과정에서, 코더 간의 일치율(kappa 0.71, weighted kappa 0.76)이 전문가와의 일치율(0.25~0.52)보다 높음을 발견한다. MedAgentCheck의 25개 항목 체크리스트를 사용하며, 코더와 전문가 간의 일치도를 분석한다.</p>
+<span class="item-authors">Nicholas I-Hsien Kuo 외 2인</span>    </div>
+    <p class="item-summary">LLMs가 생성한 인공 심혈관 코호트가 인구 기준 특성과 위험 관계를 재현하는지 평가한다. 24개의 LLM이 공통 zero-shot 프롬프트로 심혈관 질환 이력 없는 성인 코호트를 생성하고, 4개 국가의 인구 기반 연구와 비교한다. 대부분의 모델은 질병 유병률, 흡연, 사회경제적 지위, 심혈관 사건 발생률에서 기준과 크게 다르며, target-informed한 방법으로 결과를 향상시키지 않는다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">llm-judges</span><span class="taxonomy-chip">medical-ai</span><span class="taxonomy-chip">benchmark-audit</span>    </div>
+<span class="taxonomy-chip">llm-generated-data</span><span class="taxonomy-chip">epidemiological-research</span><span class="taxonomy-chip">synthetic-cohorts</span>    </div>
+  </div>
+  <div class="subsection">⚕️ Outcome &amp; Risk Prediction</div>
+  <div class="item">
+    <div class="item-title">
+<a href="https://pubmed.ncbi.nlm.nih.gov/43206452/" target="_blank" rel="noopener">A CT-enhanced multi-modal framework for predicting early conversion to arthroplasty in patients with intracapsular hip fractures.</a>    </div>
+    <div class="item-meta">
+      <span class="badge">PubMed</span>
+<span class="item-date">2026-09-01</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Dajun Jiang 외 11인</span>    </div>
+    <p class="item-summary">3D CT와 EHR 데이터를 통합하여 초기 관절Replacement 수술 예측 모델 MMHIP를 개발한다. 951명의 개발 코호트와 240명의 외부 검증 코호트에서 AUROC 0.920과 0.873을 달성, 단일 모달 기반 모델보다 우수한 성능을 보인다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">multi-modal</span><span class="taxonomy-chip">ct</span><span class="taxonomy-chip">arthroplasty</span><span class="taxonomy-chip">intracapsular-hip-fractures</span>    </div>
   </div>
 </div>
 <div class="section">
   <div class="section-header">
     <h2>🩺 의료영상 AI
-      <span class="count">8</span>
+      <span class="count">9</span>
     </h2>
   </div>
   <div class="subsection">🏥 Medical Foundation Models, VLM &amp; Report Generation</div>
-  <div class="item starred">
+  <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27086v1" target="_blank" rel="noopener">BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI</a>    </div>
+<a href="http://arxiv.org/abs/2612.27888v1" target="_blank" rel="noopener">A Unified Framework for Automated Report Generation from Multi-Sequence Fetal Brain MRI</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 5/5"><span class="filled">★★★★★</span><span class="empty"></span></span>
-<span class="item-authors">Qizhen Lan 외 11인</span>    </div>
-    <p class="item-summary">뇌 MRI 판독을 다룬다. BrainTRACE v2 벤치마크와 BrainReader를 사용한다. 3D 볼륨과 Python 제공만으로는 성능 향상이 미비하지만, BrainReader를 통해 모든 모델이 21~26점의 정확도 향상을 보인다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Xuguang Bai 외 9인</span>    </div>
+    <p class="item-summary">다중 시퀀스 태아 뇌 MRI로부터 자동 보고서 생성을 다룬다. FetalRep는 시퀀스별 3D 인코더를 사용해 전체 볼륨과 뇌 자르기를 보고서와 정렬하고, 강화 학습을 통해 보고서 생성을 조정한다. FetalRep는 내부 및 외부 검증에서 가장 높은 임상 보고서 품질 점수를 달성했다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">brain-mri</span><span class="taxonomy-chip">vision-language-models</span><span class="taxonomy-chip">medical-agents</span>    </div>
+<span class="taxonomy-chip">fetal-mri</span><span class="taxonomy-chip">automated-report-generation</span><span class="taxonomy-chip">reinforcement-learning</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26279v1" target="_blank" rel="noopener">Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI</a>    </div>
+<a href="http://arxiv.org/abs/2612.28042v1" target="_blank" rel="noopener">Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Hanyi Zhang 외 11인</span>    </div>
-    <p class="item-summary">복잡한 췌장과 부수적인 낭종을 MRI에서 평가하는 문제를 다룬다. PanAgent는 해부학적 사전 지식을 활용한 다중 에이전트 시스템으로, 췌장, PCLs, MPD, CBD를 분할하고 이를 시각-언어 모델(VLM)로 정교화한다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Huiseung Ryu 외 3인</span>    </div>
+    <p class="item-summary">의료 대형 시각-언어 모델을 시각적 질문-답변에 적응하는 데 어려움이 있다는 문제를 다룬다. 각 입력에 따라 중요한 어텐션 헤드를 식별하고 활용하는 Head Importance Score (HIS)와 Head Gate Router를 사용한다. 실험 결과, 기존의 미세 조정 방법보다 우수한 성능을 보여준다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">prior-guided</span><span class="taxonomy-chip">multi-agent</span><span class="taxonomy-chip">vision-language</span><span class="taxonomy-chip">mri</span><span class="taxonomy-chip">pancreatic-cyst</span>    </div>
+<span class="taxonomy-chip">medical-vqa</span><span class="taxonomy-chip">attention-heads</span><span class="taxonomy-chip">fine-tuning</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26307v1" target="_blank" rel="noopener">Cross-Population Transfer of Foundation Models for Breast Density Classification</a>    </div>
+<a href="http://arxiv.org/abs/2612.28370v1" target="_blank" rel="noopener">Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Shahd Soliman 외 4인</span>    </div>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Weiwei Cao 외 7인</span>    </div>
+    <p class="item-summary">3D 의료 영상 분석에서 다중 모달 대형 언어 모델(MLLMs)의 성능을 향상시키는 방법을 다룬다. MORSE는 역추론을 통해 잠재적 질병부터 시작해 의료 지식 그래프를 참조하고, 이를 이미지 공간에서 확인하는 과정을 통해 진단을 수행한다. MORSE는 내부 데이터셋 EmergeCT와 공개 데이터셋 Merlin에서 높은 평균 AUC를 달성한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">reverse-reasoning</span><span class="taxonomy-chip">3d-medical-imaging</span><span class="taxonomy-chip">mllm</span>    </div>
+  </div>
+  <div class="subsection">🫀 Segmentation, Detection &amp; Diagnosis</div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.27853v1" target="_blank" rel="noopener">SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Mohseu Rashid Subah 외 4인</span>    </div>
     <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26318v1" target="_blank" rel="noopener">Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping</a>    </div>
+<a href="http://arxiv.org/abs/2612.28089v1" target="_blank" rel="noopener">Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Tristan Gallent 외 11인</span>    </div>
-    <p class="item-summary">방사선 기초 모델이 가진 혼란스러운 연관성을 해결한다. concept-invariant fine-tuning (CIFT)을 사용하여 내부 표현에서 특정 혼란 요소를 찾아 결정에 대한 의존도를 벌한다. 222개의 자연스럽게 혼란스러운 가슴 X선 분류 작업에서 214개에서 균형 잡힌 진단 판별을 향상시키며, 텍스트와 프롬프트에 의한 혼란을 줄인다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Kai Hu 외 1인</span>    </div>
+    <p class="item-summary">3D 복부 CT에서 환자 수준의 주석이 부족한 상황에서 효율적인 진단을 다룬다. 고정된 BiomedCLIP을 기반으로 한 Local-Global Concept MIL을 사용한다. CT-RATE 데이터셋에서 Macro-AUC, mAP, Macro-F1 등에서 가장 높은 성능을 보여주는 등 다양한 데이터셋에서 우수한 성과를 나타낸다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">radiology</span><span class="taxonomy-chip">foundation-models</span><span class="taxonomy-chip">representation-shaping</span>    </div>
+<span class="taxonomy-chip">label-efficient-diagnosis</span><span class="taxonomy-chip">local-global-fusion</span><span class="taxonomy-chip">multi-instance-learning</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28253v1" target="_blank" rel="noopener">Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Xinyu Yang 외 2인</span>    </div>
+    <p class="item-summary">Whole-slide diagnosis의 부분적으로 관찰 가능한 결정 과정을 다룬다. Executable Privileged Distillation (EPD)을 사용하여 학생 에이전트가 실행 가능한 목표를 생성한다. CAMELYON16에서 Qwen3-VL-8B 에이전트는 0.888의 AUROC를 달성하여 OPD 및 RL 기반라인을 상회한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">whole-slide-diagnosis</span><span class="taxonomy-chip">executable-privileged-distillation</span><span class="taxonomy-chip">on-policy-distillation</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+<a href="http://arxiv.org/abs/2612.28313v1" target="_blank" rel="noopener">Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation</a>    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Jiusong Ge 외 11인</span>    </div>
+    <p class="item-summary">gigapixel 규모의 정확한 조직 분할 문제를 다룬다. Patho-HPR^2는 기존의 픽셀 수준 접근법 대신 패치 수준 추론 문제로 재구성하고, 계층적 프로토타입 추론과 경계 보완을 통합한다.</p>
+    <div class="item-taxonomy">
+<span class="taxonomy-chip">few-shot</span><span class="taxonomy-chip">whole-slide</span><span class="taxonomy-chip">hierarchical-prototype</span>    </div>
   </div>
   <div class="subsection">🧲 Reconstruction, Generation &amp; Benchmark</div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.27796v1" target="_blank" rel="noopener">Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT</a>    </div>
+<a href="http://arxiv.org/abs/2612.28176v1" target="_blank" rel="noopener">Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
 <span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Yifei Zhang 외 7인</span>    </div>
-    <p class="item-summary">Low-count dynamic SPECT의 이미지 비슷성 최적화 문제를 다룬다. 200개의 합성 데이터를 사용한 DynaSPECT-Bench 벤치마크를 통해 7개의 복원 아키텍처를 재학습하고 평가한다. 최적 모델은 NMSE를 50% 이상 감소시켰지만, 실제 데이터에서는 원시 저카운트 데이터가 모든 네트워크를 능가하며, 모델 순위는 Cmyo와 k2에 대해 일치하지만 K1에 약한 의의를 보여준다.</p>
-    <div class="item-taxonomy">
-<span class="taxonomy-chip">dynamic-spect</span><span class="taxonomy-chip">physiology-grounded-benchmark</span><span class="taxonomy-chip">low-count-denoising</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.25921v1" target="_blank" rel="noopener">SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Ramisa Farha 외 4인</span>    </div>
+<span class="item-authors">Yu Jiang 외 2인</span>    </div>
     <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
   </div>
   <div class="item">
     <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26168v1" target="_blank" rel="noopener">Iteration- and Coordinate-Adaptive Feature Modulation for Zero-Shot Self-Supervised Accelerated MRI Reconstruction</a>    </div>
+<a href="http://arxiv.org/abs/2612.28237v1" target="_blank" rel="noopener">PLD-Tooth: Prior-Guided Latent Diffusion for 3D Tooth Reconstruction from Panoramic Radiograph and Crown</a>    </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Namgyu Han 외 3인</span>    </div>
-    <p class="item-summary missing">요약 생성 실패 — 원문에서 확인하세요.</p>
-  </div>
-  <div class="item">
-    <div class="item-title">
-<a href="http://arxiv.org/abs/2612.26611v1" target="_blank" rel="noopener">Generalised Deep Null Space Networks with Variational Selection Operators</a>    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-<span class="item-date">2026-12-16</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
-<span class="item-authors">Zihan Lin 외 4인</span>    </div>
-    <p class="item-summary">선형 역문제에서 데이터 일관성을 강제하는 딥 널 스페이스 네트워크를 다룬다. 총변동과 학습된 볼록 리지 정규화를 포함한 비선형 변분 선택 연산자를 사용한다. 90% 압축 단일 픽셀 이미징과 4x 가속 MRI에서, 변분 선택 연산자는 Moore-Penrose 기반 방법보다 우수한 성능을 보여준다.</p>
+<span class="item-date">2026-12-17</span>      <span class="stars" title="중요도 4/5"><span class="filled">★★★★</span><span class="empty">★</span></span>
+<span class="item-authors">Yaqian Liang 외 4인</span>    </div>
+    <p class="item-summary">정확한 3D 치아 기하학을 판형 방사선 사진에서 재구성하는 것을 다룬다. Point Transformer 기반의 변분 오토인코더와 조건부 잠재 확산 모델을 사용한다. PLD-Tooth는 최저 Chamfer Distance와 최고 F1, AUC 점수를 달성하며, 더 생리학적으로 정확한 치아 기하학을 생성한다.</p>
     <div class="item-taxonomy">
-<span class="taxonomy-chip">deep-null-space-networks</span><span class="taxonomy-chip">variational-selection-operators</span><span class="taxonomy-chip">linear-inverse-problems</span>    </div>
+<span class="taxonomy-chip">3d-tooth-reconstruction</span><span class="taxonomy-chip">latent-diffusion</span><span class="taxonomy-chip">point-transformer</span>    </div>
   </div>
 </div>
 
@@ -993,37 +993,27 @@ min="2026-08-31" max="2026-12-18"
   <p class="section-description">의료 밖에서 가장 주목받은 AI 논문. 본문 쿼터와 별개로 싣습니다.</p>
   <div class="item">
     <div class="item-title">
+      <a href="https://arxiv.org/abs/2612.23279" target="_blank" rel="noopener">AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</a>
+    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+      <span class="tier tier-flagship" title="커뮤니티 주목도">FLAGSHIP</span>
+<span class="item-date">2026-12-14</span>      <span class="item-metric">▲ 338</span>
+<span class="item-authors">Kirill Borodin 외</span>    </div>
+<p class="item-summary">Speech deepfake detection의 일반화 문제를 다룬다. W2V-BERT 2.0 front-end와 AASIST graph back-end를 사용한 AASIST4를 제시하며, 26,000시간의 42개 코퍼스에서 학습한다. 20개의 테스트 세트에서 최고 성능을 보이며, 특히 15개의 공개 벤치마크에서 평균 EER 4.05%를 달성한다.</p>    <div class="item-taxonomy">
+<span class="taxonomy-chip">speech-deepfake</span><span class="taxonomy-chip">anti-spoofing</span><span class="taxonomy-chip">large-scale-study</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
       <a href="https://arxiv.org/abs/2612.22573" target="_blank" rel="noopener">360°-JEPA: Latent Prediction Is All You Need</a>
     </div>
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-14</span>      <span class="item-metric">▲ 266</span>
+<span class="item-date">2026-12-14</span>      <span class="item-metric">▲ 271</span>
 <span class="item-authors">Yao Zhang 외</span>    </div>
 <p class="item-summary">360° 팬오라믹 이미지의 3D 카메라 회전 기하학을 이해하는 문제를 다룬다. 360°-JEPA는 무수정 사전 학습된 시각 인코더를 사용해 동일한 물리적 레이를 따라 모멘텀-티처 표현을 예측하는 간단한 목표를 통해 이를 해결한다. 이 방법은 85k 팬오라믹 이미지를 처리하는 데 1.5 GPU-시간만 소요되며, 극점의 의미 유지와 깊이 정확도를 크게 향상시킨다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">360-panoramic</span><span class="taxonomy-chip">latent-prediction</span><span class="taxonomy-chip">visual-encoders</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-      <a href="https://arxiv.org/abs/2612.22396" target="_blank" rel="noopener">HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</a>
-    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-      <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-14</span>      <span class="item-metric">▲ 225</span>
-<span class="item-authors">Hao Ai 외</span>    </div>
-  </div>
-  <div class="item">
-    <div class="item-title">
-      <a href="https://arxiv.org/abs/2612.21936" target="_blank" rel="noopener">Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</a>
-    </div>
-    <div class="item-meta">
-      <span class="badge">arXiv</span>
-      <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-14</span>      <span class="item-metric">▲ 192</span>
-<span class="item-authors">Chaozhuo Li 외</span>    </div>
-<p class="item-summary">Embodied AI의 인식, 예측, 제어 능력이 발전함에 따라 실제 배포 전 안전 평가가 중요해진다. 기존의 안전 평가는 주로 기계 중심적 안전에 초점을 맞추지만, 이는 실제 인간에게 무해하다는 보장이 되지 않는다. 이를 해결하기 위해 인간 중심적 안전에 초점을 맞춘 Embodied-SafeWorld 벤치마크를 제안한다. 이 벤치마크는 다양한 위험 상황을 생성하고, 21.6K개의 위험 및 안전한 작업 쌍을 통해 9개의 위험 범주와 6개의 작업 차원을 평가한다. 23개의 모델에 대한 평가 결과, 인간 중심적 안전 부족이 널리 발견된다.</p>    <div class="item-taxonomy">
-<span class="taxonomy-chip">human-centric-safety</span><span class="taxonomy-chip">embodied-ai</span><span class="taxonomy-chip">red-teaming</span>    </div>
   </div>
   <div class="item">
     <div class="item-title">
@@ -1032,9 +1022,9 @@ min="2026-08-31" max="2026-12-18"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-03</span>      <span class="item-metric">▲ 190</span>
+<span class="item-date">2026-12-03</span>      <span class="item-metric">▲ 185</span>
 <span class="item-authors">Jintao Zhang 외</span>    </div>
-<p class="item-summary">1080p 비디오를 실시간으로 생성하는 Vidu S3 모델을 다룬다. 각 모델은 mixture-of-experts 백본을 사용하며, Vidu S3-Avatar는 음성과 텍스트 지시를 통해 캐릭터 비디오를 생성하고, Vidu S3-Editing은 비디오 스트림을 편집하며, Vidu S3-Game은 게임 설명을 플레이 가능한 세계로 변환한다. 모든 모델은 공간적 상호작용을 위한 동기화된 좌우 눈 뷰를 지원한다.</p>    <div class="item-taxonomy">
+<p class="item-summary">1080p 비디오를 실시간으로 생성하는 모델 가족 Vidu S3를 다룬다. 각 모델은 mixture-of-experts 백본을 사용하며, Vidu S3-Avatar는 음성, 텍스트, 시각적 참조로부터 캐릭터 비디오를 생성하고, Vidu S3-Editing은 들어오는 비디오 스트림을 편집하며, Vidu S3-Game은 게임 설명을 플레이 가능한 세계로 변환한다. 모든 모델은 공간적 상호작용을 위한 동기화된 좌우 눈 뷰를 지원한다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">character-interaction</span><span class="taxonomy-chip">video-editing</span><span class="taxonomy-chip">code-driven-gaming</span>    </div>
   </div>
   <div class="item">
@@ -1044,7 +1034,7 @@ min="2026-08-31" max="2026-12-18"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-11</span>      <span class="item-metric">▲ 160</span>
+<span class="item-date">2026-12-11</span>      <span class="item-metric">▲ 162</span>
 <span class="item-authors">Yixiong Chen 외</span>    </div>
 <p class="item-summary">물리학의 개방된 문제에 대해 자율 AI 에이전트가 검증 가능한 진전을 이룰 수 있는지 다룬다. 50개의 연구 과제로 구성된 OpenPhysics-Bench 벤치마크를 사용한다. 20개의 모델-하네스 구성이 1,200개의 자율 연구 실행을 통해 30개의 개방 문제에서 기존 연구 참조를 넘어가며, 35개의 새로운 과학적 결과를 도출한다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">autonomous-ai</span><span class="taxonomy-chip">physics-research</span><span class="taxonomy-chip">open-problems</span>    </div>
@@ -1056,10 +1046,22 @@ min="2026-08-31" max="2026-12-18"
     <div class="item-meta">
       <span class="badge">arXiv</span>
       <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
-<span class="item-date">2026-12-06</span>      <span class="item-metric">▲ 151</span>
+<span class="item-date">2026-12-06</span>      <span class="item-metric">▲ 140</span>
 <span class="item-authors">Ke Wang 외</span>    </div>
 <p class="item-summary">코드 생성을 미디어 제작, 인터랙티브 월드 빌딩, 물리적 제어로 확장하는 &#39;Coding2Anything&#39;을 다룬다. 코드가 생성 및 제어 인터페이스로 작용하는 7개 도메인의 시스템과 방법을 검토한다. 성공적인 실행과 작업 완료를 구분하고, 수정 과정에서 요구사항이 유지되는지 분석한다.</p>    <div class="item-taxonomy">
 <span class="taxonomy-chip">coding2anything</span><span class="taxonomy-chip">code-generation</span><span class="taxonomy-chip">interactive-worlds</span>    </div>
+  </div>
+  <div class="item">
+    <div class="item-title">
+      <a href="https://arxiv.org/abs/2612.16318" target="_blank" rel="noopener">LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence</a>
+    </div>
+    <div class="item-meta">
+      <span class="badge">arXiv</span>
+      <span class="tier tier-major" title="커뮤니티 주목도">MAJOR</span>
+<span class="item-date">2026-12-10</span>      <span class="item-metric">▲ 126</span>
+<span class="item-authors">LingSante Team</span>    </div>
+<p class="item-summary">LingSante-3.1-flash라는 560B 파라미터의 open-weight mixture-of-experts 모델을 소개한다. 이 모델은 의료 판단과 전문적 판단을 강화하면서 일반적인 능력을 유지하도록 설계되었다. 다단계 파이프라인을 사용하여 지식 획득에서 임상 의사결정 실행까지 진행한다. 전문 강화 학습 능력을 단일 모델로 통합하고, E-MOPD를 도입하여 학생 솔루션을 보존한다. 다양한 평가에서 복잡한 추론과 에이전트 작업에서 우수한 성능을 보여준다.</p>    <div class="item-taxonomy">
+<span class="taxonomy-chip">medical-intelligence</span><span class="taxonomy-chip">mixture-of-experts</span><span class="taxonomy-chip">reinforcement-learning</span>    </div>
   </div>
 </div>
 </div>
@@ -1067,8 +1069,8 @@ min="2026-08-31" max="2026-12-18"
 <footer>
   <div class="footer-inner">
     <dl>
-      <dt>데이터 기준일</dt><dd>2026-12-18</dd>
-      <dt>생성 시각</dt><dd>2026-12-18 12:23 KST</dd>
+      <dt>데이터 기준일</dt><dd>2026-12-19</dd>
+      <dt>생성 시각</dt><dd>2026-12-19 12:19 KST</dd>
     </dl>
     <nav><a href="index.html">최신</a><a href="archive/index.html">지난 뉴스 전체</a></nav>
   </div>
